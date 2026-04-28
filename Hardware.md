@@ -2,11 +2,14 @@
 
 ### Initial board used
 LILYGO T2-CAN:
+
 https://lilygo.cc/en-us/products/t-2can
 
 ### Untested idea: Full integrated IoT solution:
 LILYGO T_SIM7070G + t-simhat-can-rs485-relay-5v
+
 https://lilygo.cc/en-us/products/t-sim7070g
+
 https://lilygo.cc/en-us/products/lilygo%C2%AE-t-simhat-can-rs485-relay-5v
 
 ### Untested idea: Budget solution.
@@ -16,7 +19,10 @@ https://lilygo.cc/en-us/products/t-can485
 ## Shops
 
 ### Sumitomo NH 025 connectors:
+
 https://www.easternbeaver.com/connector-sumitomo-nh-025-series/
+
 https://www.uniquesystem-jp.com/phone/product-list/40
+
 https://www.hi-1000ec.com/product-list/212
 
