@@ -5,6 +5,12 @@ LILYGO T2-CAN:
 
 https://lilygo.cc/en-us/products/t-2can
 
+### Untested idea: Almost plug and play:
+https://www.waveshare.com/esp32-s3-rs485-can.htm
+
+### Untested idea: Extend Lilygo or Waveshare with separate controller with 4g connectivity:
+https://lilygo.cc/en-us/products/a-t-pcie
+
 ### Untested idea: Full integrated IoT solution:
 LILYGO T_SIM7070G + t-simhat-can-rs485-relay-5v
 
