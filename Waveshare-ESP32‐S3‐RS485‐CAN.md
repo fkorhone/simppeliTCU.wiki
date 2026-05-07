@@ -6,6 +6,7 @@ It works with simppeliTCU after some arduino board settings and changing can pin
 
 #define CAN_RX_PIN 16
 
+https://youtube.com/shorts/0xYwK7nrJac
 
 <img alt="waveshare_esp32-s3-rs485-CAN" src="https://github.com/user-attachments/assets/e8c8e3a3-fc9b-47f1-90f6-403702a43143" />
 
