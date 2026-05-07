@@ -7,6 +7,7 @@ https://lilygo.cc/en-us/products/t-2can
 
 ### Almost plug and play 
 Waveshare ESP32-S3-RS485-CAN - no separate power converter needed:
+
 https://www.waveshare.com/esp32-s3-rs485-can.htm
 
 ### Untested idea: Extend Lilygo or Waveshare with separate controller with 4g connectivity:
