@@ -10,8 +10,11 @@ Waveshare ESP32-S3-RS485-CAN - no separate power converter needed:
 
 https://www.waveshare.com/esp32-s3-rs485-can.htm
 
-### Untested idea: Extend Lilygo or Waveshare with separate controller with 4g connectivity:
+### Untested idea: connect Lilygo or Waveshare with separate controller with 4g connectivity + GPS
+
+Baseboard+module
 https://lilygo.cc/en-us/products/a-t-pcie
+https://lilygo.cc/en-us/products/a-t-pcie?variant=42335922094261
 
 ### Untested idea: Full integrated IoT solution:
 LILYGO T_SIM7070G + t-simhat-can-rs485-relay-5v
