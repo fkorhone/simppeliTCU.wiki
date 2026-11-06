@@ -10,6 +10,9 @@ Waveshare ESP32-S3-RS485-CAN - no separate power converter needed:
 
 https://www.waveshare.com/esp32-s3-rs485-can.htm
 
+Also 2-can bus version available:
+https://docs.waveshare.com/ESP32-S3-CAN-2CH
+
 ### Untested idea: connect Lilygo or Waveshare with separate controller with 4g connectivity + GPS
 
 Baseboard+module
@@ -23,9 +26,11 @@ https://lilygo.cc/en-us/products/t-sim7070g
 
 https://lilygo.cc/en-us/products/lilygo%C2%AE-t-simhat-can-rs485-relay-5v
 
-### Untested idea: Budget solution.
+Budget solution.
 LILYGO T-CAN485
 https://lilygo.cc/en-us/products/t-can485
+
+
 
 ## Shops
 
